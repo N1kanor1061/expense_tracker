@@ -20,7 +20,7 @@ Python 3.8 или новее. Устанавливать ничего не ну�
 ## Как запустить
 
 ```bash
-git clone <ссылка на этот репозиторий>
+git clone https://github.com/N1kanor1061/expense_tracker
 cd expense_tracker
 python main.py
 ```
