@@ -1,5 +1,6 @@
 # Личные данные пользователя — не загружаем
 expenses.json
 
-# Служебные файлы Python
+# Служебные файлы Python и pytest
 __pycache__/
+.pytest_cache/
